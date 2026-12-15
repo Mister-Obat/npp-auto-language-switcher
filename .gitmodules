@@ -1,0 +1,3 @@
+[submodule "AutoLangSwitcher"]
+	path = AutoLangSwitcher
+	url = https://github.com/Mister-Obat/npp-auto-language-switcher.git

@@ -1,0 +1,9 @@
+# Restaurer cet espace de travail
+
+La branche publique `backup/workspace` du dépôt existant conserve la mémoire et référence la branche produit par un sous-module Git épinglé. Aucun dépôt supplémentaire n’est nécessaire. Cloner avec `git clone --branch backup/workspace --recurse-submodules https://github.com/Mister-Obat/npp-auto-language-switcher.git AutoLangSwitcher-workspace`, ou exécuter `git submodule update --init` après un clone simple de cette branche. Lire `AGENTS.md`, `ai-manifest/index.md`, puis `AutoLangSwitcher/RESTORE.md`.
+
+`Perso/` contient seulement deux références tierces facultatives. Leurs URL et commits exacts figurent dans `references.json`. Pour les retrouver, exécuter `git clone <url> Perso/<nom>` puis `git -C Perso/<nom> checkout --detach <commit>`. Les remotes ont été consultés durant la sauvegarde. Ces sources ne sont pas nécessaires pour compiler le plugin. Les différences locales observées concernent uniquement les fins de ligne (`git diff --ignore-space-at-eol` vide), sans nouveau fichier non suivi. Elles sont préservées sur la machine, pas publiées comme modifications tierces.
+
+Les raccourcis Windows `*.lnk` sont propres à la machine et ne sont pas nécessaires à la restauration. Les dossiers `bin/`, `obj/`, DLL générées et copies locales `.backup-local/` restent sur disque et sont exclus. `.backup-local/README.before-backup.md` conserve la version du README avant intégration du commit distant plus récent ; son écart antérieur était uniquement CRLF/LF. Aucun réglage personnel Notepad++ ne se trouve dans cet espace : sauvegarder séparément le profil réel de l'éditeur si nécessaire.
+
+La version du produit est toujours celle indiquée par le gitlink du sous-module. Ne pas utiliser `git submodule update --remote` pour une restauration à l'identique. Aucun modèle, téléchargement ou dépendance tierce n'a été installé pendant cette sauvegarde.

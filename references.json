@@ -1,0 +1,19 @@
+{
+  "references": [
+    {
+      "path": "Perso/notepad-plus-plus",
+      "url": "https://github.com/notepad-plus-plus/notepad-plus-plus.git",
+      "commit": "93bc0b4a778fb3b6c35477ab749b6fa3b7d6cc2f",
+      "local_difference": "Line endings only; diff --ignore-space-at-eol empty",
+      "required_for_build": false
+    },
+    {
+      "path": "Perso/plugintemplate",
+      "url": "https://github.com/npp-plugins/plugintemplate",
+      "commit": "f2a7007dc150d1c448834a2c9df1e9177fcb2c33",
+      "local_difference": "Line endings only; diff --ignore-space-at-eol empty",
+      "required_for_build": false
+    }
+  ],
+  "restore": "See RESTORE-WORKSPACE.md; third-party sources are optional, not build dependencies."
+}
