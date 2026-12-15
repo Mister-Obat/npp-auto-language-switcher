@@ -26,3 +26,13 @@ AutoLangSwitcher_Config.ini
 # Metadata
 .agent/
 .gemini/
+
+# Rebuild release binaries locally; keep sources and the shared UDL
+/release/*.dll
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12

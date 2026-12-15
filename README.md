@@ -6,7 +6,7 @@ Tested with **Notepad++ 8.6**.
 
 ## Direct Downloads
 
-- [AutoLangSwitcher.dll](https://github.com/Mister-Obat/npp-auto-language-switcher/raw/main/release/AutoLangSwitcher.dll)
+- [AutoLangSwitcher.dll](https://github.com/Mister-Obat/npp-auto-language-switcher/raw/a418e62b7107bbf20ee44322ea9d8a1e82affb5d/release/AutoLangSwitcher.dll)
 - [Langue-Perso-1.xml](https://github.com/Mister-Obat/npp-auto-language-switcher/raw/main/release/Langue-Perso-1.xml) - personal UDL preset shared by Mister Obat as a ready-to-import example
 
 ## Visual Guide
@@ -31,7 +31,7 @@ Select your custom language on a document, then apply it as the default language
 
 ### Plugin Installation
 
-1. Download [AutoLangSwitcher.dll](https://github.com/Mister-Obat/npp-auto-language-switcher/raw/main/release/AutoLangSwitcher.dll).
+1. Download [AutoLangSwitcher.dll](https://github.com/Mister-Obat/npp-auto-language-switcher/raw/a418e62b7107bbf20ee44322ea9d8a1e82affb5d/release/AutoLangSwitcher.dll).
 2. Open your Notepad++ plugins directory, usually `C:\Program Files\Notepad++\plugins`.
 3. Create a folder named `AutoLangSwitcher`.
 4. Copy `AutoLangSwitcher.dll` into that folder.
@@ -83,7 +83,7 @@ Compatible avec **Notepad++ 8.6**.
 
 ### Installation Du Plugin
 
-1. Telechargez [AutoLangSwitcher.dll](https://github.com/Mister-Obat/npp-auto-language-switcher/raw/main/release/AutoLangSwitcher.dll).
+1. Telechargez [AutoLangSwitcher.dll](https://github.com/Mister-Obat/npp-auto-language-switcher/raw/a418e62b7107bbf20ee44322ea9d8a1e82affb5d/release/AutoLangSwitcher.dll).
 2. Ouvrez le dossier des plugins de Notepad++, en general `C:\Program Files\Notepad++\plugins`.
 3. Creez un dossier nomme `AutoLangSwitcher`.
 4. Copiez `AutoLangSwitcher.dll` dans ce dossier.
@@ -130,3 +130,7 @@ Ce projet est distribué sous licence AGPL-3.0.
 
 ---
 *Codé 100% par des IA, supervisé à l'arrache par Obat 😏*
+
+## Restore from source / Restaurer depuis les sources
+
+See [RESTORE.md](RESTORE.md) for the audited build environment, configuration and verification limits. Generated DLLs are excluded from new source commits. Download links above point to the existing historical binary; its runtime behavior was not retested during this backup.
